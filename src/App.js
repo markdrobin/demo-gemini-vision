@@ -4,8 +4,8 @@ import React, { useState, useEffect } from "react";
 // !! IMPORTANT: Get your key from Google AI Studio
 // !! This should NOT be in the client in a real app!
 const API_KEY = process.env.REACT_APP_API_KEY || "";
-const MODEL_NAME = "gemini-2.5-flash-preview-09-2025";
-const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL_NAME}:generateContent?key=${API_KEY}`;
+const MODEL_NAME = process.env.REACT_APP_MODEL_NAME || "gemini-2.5-flash-preview-09-2025";
+const API_URL = process.env.REACT_APP_API_URL || `https://generativelanguage.googleapis.com/v1beta/models/${MODEL_NAME}:generateContent?key=${API_KEY}`;
 
 export default function App() {
   // --- STATE ---
